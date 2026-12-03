@@ -28,7 +28,7 @@ if [ -f "wiki.png" ]; then
     cp wiki.png "../mediawiki-${NEW_VER}/"
     cp favicon.ico "../mediawiki-${NEW_VER}/"
     cp .htaccess "../mediawiki-${NEW_VER}/"
-    cp googlec9230c811948caa1.html "../mediawiki-${NEW_VER}/"
+    cp googlecnjk8978rj532klv.html "../mediawiki-${NEW_VER}/"
 fi
 
 # 5. In den neuen Ordner wechseln
